@@ -210,7 +210,7 @@ PRODUCT_PACKAGES += \
     extphonelib_product.xml ims-ext-common ims_ext_common.xml qti-telephony-hidl-wrapper \
     qti-telephony-hidl-wrapper-prd qti_telephony_hidl_wrapper.xml qti_telephony_hidl_wrapper_prd.xml \
     qti-telephony-utils qti-telephony-utils-prd qti_telephony_utils.xml qti_telephony_utils_prd.xml \
-    telephony-ext xiaomi-telephony-stub android.hardware.thermal@2.0.vendor \
+    telephony-ext  android.hardware.thermal@2.0.vendor \
     android.hardware.thermal-service.qti libpsi.vendor android.hidl.memory.block@1.0.vendor \
     vendor.qti.hardware.systemhelper@1.0.vendor update_engine update_engine_sideload \
     update_verifier android.hardware.usb-service.qti vndservicemanager \
@@ -219,7 +219,7 @@ PRODUCT_PACKAGES += \
     hostapd libwpa_client libwifi-hal-ctrl libwifi-hal-qcom wpa_supplicant wpa_supplicant.conf \
     firmware_wlan_mac.bin_symlink firmware_WCNSS_qcom_cfg.ini_symlink firmware_wlanmdsp.mbn_symlink
 
-PRODUCT_BOOT_JARS += telephony-ext xiaomi-telephony-stub
+PRODUCT_BOOT_JARS += telephony-ext 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/audio/audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration.xml \
     $(LOCAL_PATH)/configs/audio/audio_effects.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects.xml \

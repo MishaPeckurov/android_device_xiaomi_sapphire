@@ -3,7 +3,6 @@
 # Backported to LineageOS 18.1 (Android 11)
 #
 
-$(call inherit-product, hardware/qcom-caf/common/common.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 $(call inherit-product, vendor/xiaomi/sapphire/sapphire-vendor.mk)

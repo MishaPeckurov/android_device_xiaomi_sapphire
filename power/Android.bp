@@ -1,7 +1,7 @@
 cc_library_static {
     name: "libpowermode-ext-sapphire",
     defaults: [
-        "android.hardware.power-ndk_shared",
+        "android.hardware.power-ndk_platform",
     ],
     vendor: true,
     srcs: [

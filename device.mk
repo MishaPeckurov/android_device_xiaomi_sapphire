@@ -198,7 +198,6 @@ PRODUCT_PACKAGES += \
     libchrome.vendor Tag CarrierConfigResCommon FrameworksResCommon FrameworksResTarget \
     SystemUIResCommon TelecommResCommon TelephonyResCommon WifiResCommon WifiResTarget \
     FrameworksResSapphire SettingsProviderResSapphire SettingsResSapphire \
-    SystemUIResSapphire WifiResSapphire ConnectivityResSapphire \
     vendor_bt_firmware_mountpoint vendor_dsp_mountpoint vendor_firmware_mnt_mountpoint \
     vendor.qti.hardware.perf@2.2.vendor android.hardware.power-service-qti \
     libcurl.vendor libjson libjsoncpp.vendor libqti_vndfwk_detect.vendor \

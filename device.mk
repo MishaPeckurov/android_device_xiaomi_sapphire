@@ -160,7 +160,7 @@ PRODUCT_PACKAGES += \
     android.hidl.base@1.0.vendor \
     libhidltransport.vendor \
     libhwbinder.vendor \
-    IFAAService \
+     \
     ipacm \
     IPACM_cfg.xml \
     IPACM_Filter_cfg.xml \
@@ -204,7 +204,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.servicetracker@1.2.vendor android.hardware.radio@1.5.vendor \
     android.hardware.radio.config@1.2.vendor android.hardware.radio.deprecated@1.0.vendor \
     libprotobuf-cpp-full-3.9.1-vendorcompat libprotobuf-cpp-lite-3.9.1-vendorcompat librmnetctl \
-    sensors.xiaomi.v2 android.frameworks.sensorservice@1.0.vendor \
+     android.frameworks.sensorservice@1.0.vendor \
     android.hardware.sensors@2.0-service.multihal libsensorndkbridge \
     libbase_shim libhidlbase_shim extphonelib extphonelib-product extphonelib.xml \
     extphonelib_product.xml ims-ext-common ims_ext_common.xml qti-telephony-hidl-wrapper \

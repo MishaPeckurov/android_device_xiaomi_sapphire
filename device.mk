@@ -180,7 +180,6 @@ PRODUCT_ENFORCE_RRO_TARGETS := *
 DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay-lineage
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
-$(call soong_config_set,qtipower,mode_ext_lib,//$(LOCAL_PATH):libpowermode-ext-sapphire)
 $(call soong_config_set,qtipower,tap_to_wake_node,/proc/tp_gesture)
 $(call soong_config_set,qti_thermal,netlink,false)
 
